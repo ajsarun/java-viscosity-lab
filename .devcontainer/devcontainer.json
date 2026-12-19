@@ -1,0 +1,15 @@
+{
+  "name": "Java Viscosity Lab",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": ".."
+  },
+  "remoteUser": "gradle",
+  "updateRemoteUserUID": true,
+  "customizations": {
+    "vscode": {
+      "extensions": ["vscjava.vscode-java-pack", "vscjava.vscode-gradle"]
+    }
+  },
+  "postCreateCommand": "java -version && javac -version && python3 --version && gradle --version"
+}

@@ -1,0 +1,7 @@
+.gradle/
+build/
+out/
+results/
+src/main/java/lab/generated/
+__pycache__/
+*.class
